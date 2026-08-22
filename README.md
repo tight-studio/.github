@@ -1,2 +1,3 @@
-# .github
-Official GitHub profile for Tight Studio, the free Mac screen recorder and video editor.
+# Tight Studio organization profile
+
+The public profile shown on the [Tight Studio GitHub organization](https://github.com/tight-studio) lives in [`profile/README.md`](profile/README.md).
